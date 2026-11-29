@@ -9,7 +9,10 @@ My work sits between research and engineering: developing models, designing APIs
 
 - [PreTab](https://github.com/OpenTabular/PreTab): Core developer and maintainer of **PreTab**, an open-source Python library for tabular feature representation and preprocessing. PreTab focuses on numerical encodings, spline-based transformations, adaptive feature representations, neural basis expansions, and scikit-learn-compatible pipelines.
 
-## LLM and Agentic Application
-- **LLM-powered information extraction:** Leading a production system for extracting structured information from complex business documents. The system combines OCR, LLMs, FastAPI, MLflow, Docker, MongoDB, and cloud deployment patterns for scalable and reliable document understanding.
+## LLM & Agentic AI Systems
 
- - **Multi-agent enterprise assistant:** Working on a multi-agent assistant that connects LLM agents with enterprise systems such as Salesforce, SAP, internal knowledge sources, web applications, and Microsoft Teams. The system supports business workflows such as question answering, order lookup, order creation, order updates, tool calling, agent orchestration, and agent-to-agent communication.
+Leading the development and architecture of two production AI platforms at BASF, focusing on scalability, reliability, modularity, and evaluation.
+
+- **LLM-powered information extraction:** Developing a platform (mySmartOrder) for structured information extraction from complex order related documents, combining OCR, LLMs, embedding-based retrieval, and domain-specific knowledge. Key areas include extraction accuracy, latency optimization, distributed processing, evaluation, and observability.
+
+- **Multi-agent enterprise assistant:** Developing a modular agentic AI platform that connects specialized LLM agents with enterprise systems and knowledge sources. Key areas include agent orchestration, MCP integration, tool calling, agent-to-agent communication, intent routing, guardrails, multi-query workflows, and fault-tolerant execution.
